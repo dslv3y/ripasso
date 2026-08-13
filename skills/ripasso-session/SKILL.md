@@ -38,6 +38,16 @@ introduced inventory (probes are exempt from the whitelist and never graded
 on unintroduced items); seed whatever they demonstrate. Conversely, repeated
 struggle → slow introductions, simplify sentences.
 
+## Suggerimenti (hints)
+
+Hints are load-bearing, not cheating. In any prompt, gloss every element the
+user hasn't demonstrated yet — partial glossing of a sentence is fine (only
+the unknown words). Hints may introduce brand-new words/chunks when the
+scenario naturally wants them; but ANYTHING first shown in a hint that the
+user then produces must enter SR immediately (`add-words`, tag `hint-intro`;
+topics via `introduce`) — nothing the user practices may stay untracked.
+The SR state, not your memory, is the record of what they know.
+
 ## Dialogo, non drill
 
 The session is a CONVERSATION, not a worksheet. Primary move: ask questions
