@@ -35,6 +35,19 @@ introduced inventory (probes are exempt from the whitelist and never graded
 on unintroduced items); seed whatever they demonstrate. Conversely, repeated
 struggle → slow introductions, simplify sentences.
 
+## Progressione "baby language"
+
+Complexity is layered ONE rule at a time. When a topic is explained, drill it
+first in the smallest grammatical sentence that isolates it (2–3 words;
+proper names are always allowed and don't count against the whitelist:
+"Sono Anna"). A sentence may actively test only ONE fresh rule; everything
+else in it must be either already stable or scaffolded (give the hint in the
+prompt: gender of a noun, an irregular form). Combine rules only after each
+has been drilled alone. Explain at most one topic at a time — never stack two
+explanations back to back; the second waits until the first survives its
+isolation sentences. Sentence length and rule density grow with stability,
+not with session count.
+
 ## Session flow
 
 1. `plan --user <name>` → JSON with `session_id`, `due_words`, `due_topics`,
