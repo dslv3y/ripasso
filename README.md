@@ -66,3 +66,11 @@ python3 tests/simulate.py            # 30-day synthetic learner smoke test
 
 `fsrs/` is vendored py-fsrs 6.3.2 (BSD-3) minus the optimizer, so the app runs
 offline with zero dependencies beyond Python 3.10+.
+
+## Install as a skill
+
+`python3 tools/build_skill.py` builds `dist/ripasso.skill` — a portable,
+LLM-agnostic skill file. Import it into Claude (or any agent that reads
+SKILL.md bundles); on first use it clones this repo, runs `init`, creates a
+profile, and then follows the session runbook. Set the repo URL in
+`tools/build_skill.py` after publishing.
