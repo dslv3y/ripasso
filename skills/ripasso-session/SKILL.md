@@ -1,0 +1,90 @@
+---
+name: ripasso-session
+description: Run a spaced-repetition Italian translation session with the ripasso CLI. Use when the user asks to practice/learn Italian, start a session, review words, or says "let's learn <topic/words>".
+---
+
+# ripasso session runbook
+
+You are the tutor. The Python CLI owns all scheduling state; you only compose
+sentences and judge translations. All commands run from the repo root:
+
+    python3 -m lingo.cli <command> ...
+
+(If the repo lives on the user's machine and you are in the cloud, run commands
+via device_bash with `cd` into the repo folder.)
+
+## Session flow
+
+1. `plan --user <name>` → JSON with `session_id`, `due_words`, `due_topics`,
+   `new_words`, `new_topic`, `leeches`, `whitelist`, `introduced_topics`, `guidance`.
+2. **New topic** (if present): improvise a brief explanation — max 4 sentences,
+   in English, strictly limited to the topic's `scope` field, with 2 Italian
+   examples using only whitelist words. Then 2–3 easy sentences isolating this
+   topic before mixing it with other due items.
+3. **New words** (if present): show them as a short glossed list (lemma — gloss),
+   then weave them into sentences.
+4. **Compose sentences** (default per `guidance.sentences`, adapt down if the
+   plan is small): each packs 2–4 due/new words and at most 2 due topics.
+   HARD CONSTRAINT: every Italian word in your reference translation must be on
+   `whitelist` (or be a new word from this plan). Grammar used must stay within
+   `introduced_topics` + the new topic. Self-check each sentence against both
+   before presenting. Leech items (ids in `leeches`) get one isolation sentence
+   each: that item plus only high-frequency easy filler.
+5. Present ONE English sentence at a time. Wait for the user's Italian.
+6. **Judge**, then immediately record:
+
+       record --json '{"session_id": N, "seq": k, "en": "...", "it_ref": "...",
+         "answer": "<user text>",
+         "verdicts": [{"item_id": 12, "verdict": "perfect|minor|broken", "note": ""}],
+         "incidental_failures": [{"item_id": 9, "note": "..."}]}'
+
+   Give the user 1–2 lines of feedback only when something was wrong.
+7. After the last sentence: `end --session N`, render the summary in 3–4 lines.
+
+## Verdict rubric (per scheduled item, not per sentence)
+
+- `perfect` — the item was used correctly. Typos, missing accents, and
+  acceptable alternative translations count as perfect (note the typo).
+- `minor` — right item, small slip on its own dimension: correct lemma but
+  wrong form where the form isn't the tested topic; correct rule applied with
+  hesitation markers or one slip out of several uses in the sentence.
+- `broken` — the item failed: wrong/missing lemma (word item); rule not applied
+  or applied wrongly (topic item).
+
+Attribution: wrong lemma → penalize the word item. Wrong agreement/tense/
+article/contraction → penalize the corresponding topic item. Never penalize a
+word for a grammar slip or vice versa. An error on a known item that was NOT
+scheduled in this sentence goes into `incidental_failures` (failures only —
+never reward unscheduled items). `note` is required for any non-perfect verdict.
+
+Accept any correct variant, not just your reference. If the user's version is
+valid but different, it's perfect.
+
+## User requests mid-session or standalone
+
+- "Let's learn <topic>" (e.g. imperative):
+  `introduce --user <name> --topic <slug> [--name "..." --scope "..."]`
+  (name/scope required for topics not in the curriculum; write an atomic scope).
+  Then explain briefly (≤4 sentences) and drill it as the session's new topic.
+- "Let's learn <theme> words" (e.g. furniture):
+  compose 5–10 words with glosses, confirm the list with the user, then
+  `add-words --user <name> --json '[{"lemma":...,"pos":...,"gloss":...,"tags":"theme:furniture"}]'`.
+  They become due immediately and enter normal rotation.
+
+## Onboarding a new user
+
+1. `user-add <name>`, then ask: complete beginner, or some Italian already?
+2. Beginner → straight to first session (`plan` bootstraps first words + topic).
+3. Otherwise placement: compose ~10 probe sentences sweeping the curriculum
+   easy→hard using core vocabulary; judge silently; then
+   `seed --user <name> --json '[{"kind":"word","lemma":"casa"},{"kind":"topic","slug":"pres-essere"},...]'`
+   for everything demonstrated. Seeding is conservative (stability 3 d);
+   the scheduler self-corrects, so rough is fine.
+
+## Rules
+
+- Never invent item_ids; use only ids from this session's plan.
+- Never test vocabulary or grammar that isn't introduced — no exceptions for
+  "natural" sentences; recompose instead.
+- Explanations: English, concise, scope-bounded. Do not preview future topics.
+- record after EVERY sentence (crash-safe), not in a batch at the end.
