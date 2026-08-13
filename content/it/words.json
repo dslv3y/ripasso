@@ -1,111 +1,4052 @@
 [
-  {"lemma": "essere", "pos": "verb", "gloss": "to be", "tags": "irregular"},
-  {"lemma": "avere", "pos": "verb", "gloss": "to have", "tags": "irregular"},
-  {"lemma": "casa", "pos": "noun", "gloss": "house, home", "tags": "f"},
-  {"lemma": "libro", "pos": "noun", "gloss": "book", "tags": "m"},
-  {"lemma": "ragazzo", "pos": "noun", "gloss": "boy", "tags": "m"},
-  {"lemma": "ragazza", "pos": "noun", "gloss": "girl", "tags": "f"},
-  {"lemma": "amico", "pos": "noun", "gloss": "friend (m)", "tags": "m"},
-  {"lemma": "amica", "pos": "noun", "gloss": "friend (f)", "tags": "f"},
-  {"lemma": "acqua", "pos": "noun", "gloss": "water", "tags": "f"},
-  {"lemma": "caffè", "pos": "noun", "gloss": "coffee", "tags": "m,invariable"},
-  {"lemma": "e", "pos": "conj", "gloss": "and"},
-  {"lemma": "o", "pos": "conj", "gloss": "or"},
-  {"lemma": "ma", "pos": "conj", "gloss": "but"},
-  {"lemma": "io", "pos": "pron", "gloss": "I"},
-  {"lemma": "tu", "pos": "pron", "gloss": "you (sg)"},
-  {"lemma": "lui", "pos": "pron", "gloss": "he"},
-  {"lemma": "lei", "pos": "pron", "gloss": "she"},
-  {"lemma": "noi", "pos": "pron", "gloss": "we"},
-  {"lemma": "voi", "pos": "pron", "gloss": "you (pl)"},
-  {"lemma": "loro", "pos": "pron", "gloss": "they"},
-  {"lemma": "sì", "pos": "adv", "gloss": "yes"},
-  {"lemma": "no", "pos": "adv", "gloss": "no"},
-  {"lemma": "uomo", "pos": "noun", "gloss": "man", "tags": "m,irregular-plural:uomini"},
-  {"lemma": "donna", "pos": "noun", "gloss": "woman", "tags": "f"},
-  {"lemma": "giorno", "pos": "noun", "gloss": "day", "tags": "m"},
-  {"lemma": "notte", "pos": "noun", "gloss": "night", "tags": "f"},
-  {"lemma": "gatto", "pos": "noun", "gloss": "cat", "tags": "m"},
-  {"lemma": "cane", "pos": "noun", "gloss": "dog", "tags": "m"},
-  {"lemma": "città", "pos": "noun", "gloss": "city", "tags": "f,invariable"},
-  {"lemma": "grande", "pos": "adj", "gloss": "big, great", "tags": "e-class"},
-  {"lemma": "piccolo", "pos": "adj", "gloss": "small", "tags": "o-class"},
-  {"lemma": "bello", "pos": "adj", "gloss": "beautiful", "tags": "o-class"},
-  {"lemma": "buono", "pos": "adj", "gloss": "good", "tags": "o-class"},
-  {"lemma": "nuovo", "pos": "adj", "gloss": "new", "tags": "o-class"},
-  {"lemma": "vecchio", "pos": "adj", "gloss": "old", "tags": "o-class"},
-  {"lemma": "molto", "pos": "adv", "gloss": "very, a lot"},
-  {"lemma": "anche", "pos": "adv", "gloss": "also, too"},
-  {"lemma": "qui", "pos": "adv", "gloss": "here"},
-  {"lemma": "lì", "pos": "adv", "gloss": "there"},
-  {"lemma": "oggi", "pos": "adv", "gloss": "today"},
-  {"lemma": "domani", "pos": "adv", "gloss": "tomorrow"},
-  {"lemma": "adesso", "pos": "adv", "gloss": "now"},
-  {"lemma": "sempre", "pos": "adv", "gloss": "always"},
-  {"lemma": "di", "pos": "prep", "gloss": "of, from"},
-  {"lemma": "a", "pos": "prep", "gloss": "to, at"},
-  {"lemma": "da", "pos": "prep", "gloss": "from, by, at someone's place"},
-  {"lemma": "in", "pos": "prep", "gloss": "in, to (countries, closed spaces)"},
-  {"lemma": "con", "pos": "prep", "gloss": "with"},
-  {"lemma": "su", "pos": "prep", "gloss": "on, about"},
-  {"lemma": "per", "pos": "prep", "gloss": "for, through"},
-  {"lemma": "tra", "pos": "prep", "gloss": "between, among, in (time)"},
-  {"lemma": "parlare", "pos": "verb", "gloss": "to speak, talk", "tags": "are"},
-  {"lemma": "mangiare", "pos": "verb", "gloss": "to eat", "tags": "are"},
-  {"lemma": "lavorare", "pos": "verb", "gloss": "to work", "tags": "are"},
-  {"lemma": "abitare", "pos": "verb", "gloss": "to live (reside)", "tags": "are"},
-  {"lemma": "comprare", "pos": "verb", "gloss": "to buy", "tags": "are"},
-  {"lemma": "guardare", "pos": "verb", "gloss": "to watch, look at", "tags": "are"},
-  {"lemma": "ascoltare", "pos": "verb", "gloss": "to listen to", "tags": "are"},
-  {"lemma": "studiare", "pos": "verb", "gloss": "to study", "tags": "are"},
-  {"lemma": "amare", "pos": "verb", "gloss": "to love", "tags": "are"},
-  {"lemma": "pane", "pos": "noun", "gloss": "bread", "tags": "m"},
-  {"lemma": "latte", "pos": "noun", "gloss": "milk", "tags": "m"},
-  {"lemma": "vino", "pos": "noun", "gloss": "wine", "tags": "m"},
-  {"lemma": "tavolo", "pos": "noun", "gloss": "table", "tags": "m"},
-  {"lemma": "sedia", "pos": "noun", "gloss": "chair", "tags": "f"},
-  {"lemma": "scuola", "pos": "noun", "gloss": "school", "tags": "f"},
-  {"lemma": "lavoro", "pos": "noun", "gloss": "work, job", "tags": "m"},
-  {"lemma": "famiglia", "pos": "noun", "gloss": "family", "tags": "f"},
-  {"lemma": "madre", "pos": "noun", "gloss": "mother", "tags": "f"},
-  {"lemma": "padre", "pos": "noun", "gloss": "father", "tags": "m"},
-  {"lemma": "fratello", "pos": "noun", "gloss": "brother", "tags": "m"},
-  {"lemma": "sorella", "pos": "noun", "gloss": "sister", "tags": "f"},
-  {"lemma": "nome", "pos": "noun", "gloss": "name", "tags": "m"},
-  {"lemma": "cosa", "pos": "noun", "gloss": "thing; what (in questions)", "tags": "f"},
-  {"lemma": "tempo", "pos": "noun", "gloss": "time; weather", "tags": "m"},
-  {"lemma": "anno", "pos": "noun", "gloss": "year", "tags": "m"},
-  {"lemma": "mare", "pos": "noun", "gloss": "sea", "tags": "m"},
-  {"lemma": "sole", "pos": "noun", "gloss": "sun", "tags": "m"},
-  {"lemma": "strada", "pos": "noun", "gloss": "street, road", "tags": "f"},
-  {"lemma": "negozio", "pos": "noun", "gloss": "shop", "tags": "m"},
-  {"lemma": "studente", "pos": "noun", "gloss": "student (m)", "tags": "m"},
-  {"lemma": "studentessa", "pos": "noun", "gloss": "student (f)", "tags": "f"},
-  {"lemma": "italiano", "pos": "adj", "gloss": "Italian", "tags": "o-class"},
-  {"lemma": "felice", "pos": "adj", "gloss": "happy", "tags": "e-class"},
-  {"lemma": "stanco", "pos": "adj", "gloss": "tired", "tags": "o-class"},
-  {"lemma": "rosso", "pos": "adj", "gloss": "red", "tags": "o-class"},
-  {"lemma": "bianco", "pos": "adj", "gloss": "white", "tags": "o-class"},
-  {"lemma": "nero", "pos": "adj", "gloss": "black", "tags": "o-class"},
-  {"lemma": "vedere", "pos": "verb", "gloss": "to see", "tags": "ere"},
-  {"lemma": "prendere", "pos": "verb", "gloss": "to take, to have (food/drink)", "tags": "ere"},
-  {"lemma": "leggere", "pos": "verb", "gloss": "to read", "tags": "ere"},
-  {"lemma": "scrivere", "pos": "verb", "gloss": "to write", "tags": "ere"},
-  {"lemma": "vivere", "pos": "verb", "gloss": "to live", "tags": "ere"},
-  {"lemma": "dormire", "pos": "verb", "gloss": "to sleep", "tags": "ire"},
-  {"lemma": "aprire", "pos": "verb", "gloss": "to open", "tags": "ire"},
-  {"lemma": "sentire", "pos": "verb", "gloss": "to hear, to feel", "tags": "ire"},
-  {"lemma": "capire", "pos": "verb", "gloss": "to understand", "tags": "ire,isc"},
-  {"lemma": "finire", "pos": "verb", "gloss": "to finish", "tags": "ire,isc"},
-  {"lemma": "preferire", "pos": "verb", "gloss": "to prefer", "tags": "ire,isc"},
-  {"lemma": "dove", "pos": "adv", "gloss": "where"},
-  {"lemma": "quando", "pos": "adv", "gloss": "when"},
-  {"lemma": "come", "pos": "adv", "gloss": "how; like, as"},
-  {"lemma": "perché", "pos": "adv", "gloss": "why; because"},
-  {"lemma": "chi", "pos": "pron", "gloss": "who"},
-  {"lemma": "che", "pos": "pron", "gloss": "that, which; what"},
-  {"lemma": "bene", "pos": "adv", "gloss": "well"},
-  {"lemma": "male", "pos": "adv", "gloss": "badly"},
-  {"lemma": "poco", "pos": "adv", "gloss": "little, few"},
-  {"lemma": "ora", "pos": "noun", "gloss": "hour; now (adv.)", "tags": "f"}
+ {
+  "lemma": "essere",
+  "pos": "verb",
+  "gloss": "to be",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "avere",
+  "pos": "verb",
+  "gloss": "to have",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "casa",
+  "pos": "noun",
+  "gloss": "house, home",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "libro",
+  "pos": "noun",
+  "gloss": "book",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "ragazzo",
+  "pos": "noun",
+  "gloss": "boy",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "ragazza",
+  "pos": "noun",
+  "gloss": "girl",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "amico",
+  "pos": "noun",
+  "gloss": "friend (m)",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "amica",
+  "pos": "noun",
+  "gloss": "friend (f)",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "acqua",
+  "pos": "noun",
+  "gloss": "water",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "caffè",
+  "pos": "noun",
+  "gloss": "coffee, espresso",
+  "tags": "m,invariable,a1,theme:bar"
+ },
+ {
+  "lemma": "e",
+  "pos": "conj",
+  "gloss": "and",
+  "tags": "a1"
+ },
+ {
+  "lemma": "o",
+  "pos": "conj",
+  "gloss": "or",
+  "tags": "a1"
+ },
+ {
+  "lemma": "ma",
+  "pos": "conj",
+  "gloss": "but",
+  "tags": "a1"
+ },
+ {
+  "lemma": "io",
+  "pos": "pron",
+  "gloss": "I",
+  "tags": "a1"
+ },
+ {
+  "lemma": "tu",
+  "pos": "pron",
+  "gloss": "you (sg)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "lui",
+  "pos": "pron",
+  "gloss": "he",
+  "tags": "a1"
+ },
+ {
+  "lemma": "lei",
+  "pos": "pron",
+  "gloss": "she; you (formal)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "noi",
+  "pos": "pron",
+  "gloss": "we",
+  "tags": "a1"
+ },
+ {
+  "lemma": "voi",
+  "pos": "pron",
+  "gloss": "you (pl)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "loro",
+  "pos": "pron",
+  "gloss": "they",
+  "tags": "a1"
+ },
+ {
+  "lemma": "sì",
+  "pos": "adv",
+  "gloss": "yes",
+  "tags": "a1"
+ },
+ {
+  "lemma": "no",
+  "pos": "adv",
+  "gloss": "no",
+  "tags": "a1"
+ },
+ {
+  "lemma": "buongiorno",
+  "pos": "intj",
+  "gloss": "good morning",
+  "tags": "a1,theme:bar"
+ },
+ {
+  "lemma": "buonasera",
+  "pos": "intj",
+  "gloss": "good evening",
+  "tags": "a1"
+ },
+ {
+  "lemma": "ciao",
+  "pos": "intj",
+  "gloss": "hi / bye (informal)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "arrivederci",
+  "pos": "intj",
+  "gloss": "goodbye",
+  "tags": "a1"
+ },
+ {
+  "lemma": "grazie",
+  "pos": "intj",
+  "gloss": "thank you",
+  "tags": "a1,theme:bar"
+ },
+ {
+  "lemma": "prego",
+  "pos": "intj",
+  "gloss": "you're welcome / here you go",
+  "tags": "a1,theme:bar"
+ },
+ {
+  "lemma": "scusi",
+  "pos": "intj",
+  "gloss": "excuse me (formal)",
+  "tags": "a1,theme:bar"
+ },
+ {
+  "lemma": "scusa",
+  "pos": "intj",
+  "gloss": "excuse me (informal)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "per favore",
+  "pos": "phrase",
+  "gloss": "please",
+  "tags": "a1,chunk,theme:bar"
+ },
+ {
+  "lemma": "vorrei",
+  "pos": "phrase",
+  "gloss": "I would like (fixed ordering phrase)",
+  "tags": "a1,chunk,theme:bar"
+ },
+ {
+  "lemma": "piacere",
+  "pos": "intj",
+  "gloss": "nice to meet you",
+  "tags": "a1"
+ },
+ {
+  "lemma": "va bene",
+  "pos": "phrase",
+  "gloss": "okay, all right",
+  "tags": "a1,chunk"
+ },
+ {
+  "lemma": "di",
+  "pos": "prep",
+  "gloss": "of, from",
+  "tags": "a1"
+ },
+ {
+  "lemma": "a",
+  "pos": "prep",
+  "gloss": "to, at",
+  "tags": "a1"
+ },
+ {
+  "lemma": "da",
+  "pos": "prep",
+  "gloss": "from, by, at someone's place",
+  "tags": "a1"
+ },
+ {
+  "lemma": "in",
+  "pos": "prep",
+  "gloss": "in, to (countries, closed spaces)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "con",
+  "pos": "prep",
+  "gloss": "with",
+  "tags": "a1"
+ },
+ {
+  "lemma": "su",
+  "pos": "prep",
+  "gloss": "on, about",
+  "tags": "a1"
+ },
+ {
+  "lemma": "per",
+  "pos": "prep",
+  "gloss": "for, through",
+  "tags": "a1"
+ },
+ {
+  "lemma": "tra",
+  "pos": "prep",
+  "gloss": "between, among, in (time)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "senza",
+  "pos": "prep",
+  "gloss": "without",
+  "tags": "a1"
+ },
+ {
+  "lemma": "dopo",
+  "pos": "prep",
+  "gloss": "after",
+  "tags": "a1"
+ },
+ {
+  "lemma": "prima",
+  "pos": "adv",
+  "gloss": "before, earlier",
+  "tags": "a1"
+ },
+ {
+  "lemma": "molto",
+  "pos": "adv",
+  "gloss": "very, a lot",
+  "tags": "a1"
+ },
+ {
+  "lemma": "poco",
+  "pos": "adv",
+  "gloss": "little, few",
+  "tags": "a1"
+ },
+ {
+  "lemma": "troppo",
+  "pos": "adv",
+  "gloss": "too much",
+  "tags": "a1"
+ },
+ {
+  "lemma": "anche",
+  "pos": "adv",
+  "gloss": "also, too",
+  "tags": "a1"
+ },
+ {
+  "lemma": "non",
+  "pos": "adv",
+  "gloss": "not",
+  "tags": "a1"
+ },
+ {
+  "lemma": "bene",
+  "pos": "adv",
+  "gloss": "well",
+  "tags": "a1"
+ },
+ {
+  "lemma": "male",
+  "pos": "adv",
+  "gloss": "badly",
+  "tags": "a1"
+ },
+ {
+  "lemma": "qui",
+  "pos": "adv",
+  "gloss": "here",
+  "tags": "a1"
+ },
+ {
+  "lemma": "lì",
+  "pos": "adv",
+  "gloss": "there",
+  "tags": "a1"
+ },
+ {
+  "lemma": "oggi",
+  "pos": "adv",
+  "gloss": "today",
+  "tags": "a1"
+ },
+ {
+  "lemma": "domani",
+  "pos": "adv",
+  "gloss": "tomorrow",
+  "tags": "a1"
+ },
+ {
+  "lemma": "ieri",
+  "pos": "adv",
+  "gloss": "yesterday",
+  "tags": "a1"
+ },
+ {
+  "lemma": "adesso",
+  "pos": "adv",
+  "gloss": "now",
+  "tags": "a1"
+ },
+ {
+  "lemma": "sempre",
+  "pos": "adv",
+  "gloss": "always",
+  "tags": "a1"
+ },
+ {
+  "lemma": "mai",
+  "pos": "adv",
+  "gloss": "never, ever",
+  "tags": "a1"
+ },
+ {
+  "lemma": "spesso",
+  "pos": "adv",
+  "gloss": "often",
+  "tags": "a1"
+ },
+ {
+  "lemma": "già",
+  "pos": "adv",
+  "gloss": "already",
+  "tags": "a1"
+ },
+ {
+  "lemma": "ancora",
+  "pos": "adv",
+  "gloss": "still, yet, again",
+  "tags": "a1"
+ },
+ {
+  "lemma": "solo",
+  "pos": "adv",
+  "gloss": "only",
+  "tags": "a1"
+ },
+ {
+  "lemma": "dove",
+  "pos": "adv",
+  "gloss": "where",
+  "tags": "a1"
+ },
+ {
+  "lemma": "quando",
+  "pos": "adv",
+  "gloss": "when",
+  "tags": "a1"
+ },
+ {
+  "lemma": "come",
+  "pos": "adv",
+  "gloss": "how; like, as",
+  "tags": "a1"
+ },
+ {
+  "lemma": "perché",
+  "pos": "adv",
+  "gloss": "why; because",
+  "tags": "a1"
+ },
+ {
+  "lemma": "quanto",
+  "pos": "adv",
+  "gloss": "how much",
+  "tags": "a1"
+ },
+ {
+  "lemma": "chi",
+  "pos": "pron",
+  "gloss": "who",
+  "tags": "a1"
+ },
+ {
+  "lemma": "che",
+  "pos": "pron",
+  "gloss": "that, which; what",
+  "tags": "a1"
+ },
+ {
+  "lemma": "questo",
+  "pos": "pron",
+  "gloss": "this",
+  "tags": "a1"
+ },
+ {
+  "lemma": "quello",
+  "pos": "pron",
+  "gloss": "that",
+  "tags": "a1"
+ },
+ {
+  "lemma": "qualcosa",
+  "pos": "pron",
+  "gloss": "something",
+  "tags": "a1"
+ },
+ {
+  "lemma": "niente",
+  "pos": "pron",
+  "gloss": "nothing",
+  "tags": "a1"
+ },
+ {
+  "lemma": "tutto",
+  "pos": "pron",
+  "gloss": "everything, all",
+  "tags": "a1"
+ },
+ {
+  "lemma": "uno",
+  "pos": "num",
+  "gloss": "one",
+  "tags": "a1"
+ },
+ {
+  "lemma": "due",
+  "pos": "num",
+  "gloss": "two",
+  "tags": "a1"
+ },
+ {
+  "lemma": "tre",
+  "pos": "num",
+  "gloss": "three",
+  "tags": "a1"
+ },
+ {
+  "lemma": "quattro",
+  "pos": "num",
+  "gloss": "four",
+  "tags": "a1"
+ },
+ {
+  "lemma": "cinque",
+  "pos": "num",
+  "gloss": "five",
+  "tags": "a1"
+ },
+ {
+  "lemma": "sei",
+  "pos": "num",
+  "gloss": "six",
+  "tags": "a1"
+ },
+ {
+  "lemma": "sette",
+  "pos": "num",
+  "gloss": "seven",
+  "tags": "a1"
+ },
+ {
+  "lemma": "otto",
+  "pos": "num",
+  "gloss": "eight",
+  "tags": "a1"
+ },
+ {
+  "lemma": "nove",
+  "pos": "num",
+  "gloss": "nine",
+  "tags": "a1"
+ },
+ {
+  "lemma": "dieci",
+  "pos": "num",
+  "gloss": "ten",
+  "tags": "a1"
+ },
+ {
+  "lemma": "undici",
+  "pos": "num",
+  "gloss": "eleven",
+  "tags": "a1"
+ },
+ {
+  "lemma": "dodici",
+  "pos": "num",
+  "gloss": "twelve",
+  "tags": "a1"
+ },
+ {
+  "lemma": "venti",
+  "pos": "num",
+  "gloss": "twenty",
+  "tags": "a1"
+ },
+ {
+  "lemma": "trenta",
+  "pos": "num",
+  "gloss": "thirty",
+  "tags": "a1"
+ },
+ {
+  "lemma": "cento",
+  "pos": "num",
+  "gloss": "hundred",
+  "tags": "a1"
+ },
+ {
+  "lemma": "mille",
+  "pos": "num",
+  "gloss": "thousand",
+  "tags": "a1"
+ },
+ {
+  "lemma": "parlare",
+  "pos": "verb",
+  "gloss": "to speak, talk",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "mangiare",
+  "pos": "verb",
+  "gloss": "to eat",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "bere",
+  "pos": "verb",
+  "gloss": "to drink",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "andare",
+  "pos": "verb",
+  "gloss": "to go",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "venire",
+  "pos": "verb",
+  "gloss": "to come",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "fare",
+  "pos": "verb",
+  "gloss": "to do, make",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "stare",
+  "pos": "verb",
+  "gloss": "to stay, be (health/progress)",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "dare",
+  "pos": "verb",
+  "gloss": "to give",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "dire",
+  "pos": "verb",
+  "gloss": "to say, tell",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "volere",
+  "pos": "verb",
+  "gloss": "to want",
+  "tags": "irregular,modal,a1"
+ },
+ {
+  "lemma": "potere",
+  "pos": "verb",
+  "gloss": "can, to be able",
+  "tags": "irregular,modal,a1"
+ },
+ {
+  "lemma": "dovere",
+  "pos": "verb",
+  "gloss": "must, to have to",
+  "tags": "irregular,modal,a1"
+ },
+ {
+  "lemma": "sapere",
+  "pos": "verb",
+  "gloss": "to know (facts, how to)",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "conoscere",
+  "pos": "verb",
+  "gloss": "to know (people, places)",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "vedere",
+  "pos": "verb",
+  "gloss": "to see",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "guardare",
+  "pos": "verb",
+  "gloss": "to watch, look at",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "sentire",
+  "pos": "verb",
+  "gloss": "to hear, to feel",
+  "tags": "ire,a1"
+ },
+ {
+  "lemma": "ascoltare",
+  "pos": "verb",
+  "gloss": "to listen to",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "prendere",
+  "pos": "verb",
+  "gloss": "to take, to have (food/drink)",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "leggere",
+  "pos": "verb",
+  "gloss": "to read",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "scrivere",
+  "pos": "verb",
+  "gloss": "to write",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "dormire",
+  "pos": "verb",
+  "gloss": "to sleep",
+  "tags": "ire,a1"
+ },
+ {
+  "lemma": "aprire",
+  "pos": "verb",
+  "gloss": "to open",
+  "tags": "ire,a1"
+ },
+ {
+  "lemma": "chiudere",
+  "pos": "verb",
+  "gloss": "to close",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "capire",
+  "pos": "verb",
+  "gloss": "to understand",
+  "tags": "ire,isc,a1"
+ },
+ {
+  "lemma": "finire",
+  "pos": "verb",
+  "gloss": "to finish",
+  "tags": "ire,isc,a1"
+ },
+ {
+  "lemma": "preferire",
+  "pos": "verb",
+  "gloss": "to prefer",
+  "tags": "ire,isc,a1"
+ },
+ {
+  "lemma": "abitare",
+  "pos": "verb",
+  "gloss": "to live (reside)",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "vivere",
+  "pos": "verb",
+  "gloss": "to live",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "lavorare",
+  "pos": "verb",
+  "gloss": "to work",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "studiare",
+  "pos": "verb",
+  "gloss": "to study",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "comprare",
+  "pos": "verb",
+  "gloss": "to buy",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "pagare",
+  "pos": "verb",
+  "gloss": "to pay",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "costare",
+  "pos": "verb",
+  "gloss": "to cost",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "amare",
+  "pos": "verb",
+  "gloss": "to love",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "piacere",
+  "pos": "verb",
+  "gloss": "to be pleasing (mi piace = I like)",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "chiamarsi",
+  "pos": "verb",
+  "gloss": "to be called",
+  "tags": "are,reflexive,a1"
+ },
+ {
+  "lemma": "arrivare",
+  "pos": "verb",
+  "gloss": "to arrive",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "partire",
+  "pos": "verb",
+  "gloss": "to leave, depart",
+  "tags": "ire,a1"
+ },
+ {
+  "lemma": "entrare",
+  "pos": "verb",
+  "gloss": "to enter",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "uscire",
+  "pos": "verb",
+  "gloss": "to go out",
+  "tags": "irregular,a1"
+ },
+ {
+  "lemma": "tornare",
+  "pos": "verb",
+  "gloss": "to return, go back",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "aspettare",
+  "pos": "verb",
+  "gloss": "to wait (for)",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "cercare",
+  "pos": "verb",
+  "gloss": "to look for",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "trovare",
+  "pos": "verb",
+  "gloss": "to find",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "pensare",
+  "pos": "verb",
+  "gloss": "to think",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "credere",
+  "pos": "verb",
+  "gloss": "to believe",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "chiedere",
+  "pos": "verb",
+  "gloss": "to ask (for)",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "rispondere",
+  "pos": "verb",
+  "gloss": "to answer",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "aiutare",
+  "pos": "verb",
+  "gloss": "to help",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "giocare",
+  "pos": "verb",
+  "gloss": "to play (game/sport)",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "suonare",
+  "pos": "verb",
+  "gloss": "to play (instrument); to ring",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "cucinare",
+  "pos": "verb",
+  "gloss": "to cook",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "portare",
+  "pos": "verb",
+  "gloss": "to bring, carry, wear",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "mettere",
+  "pos": "verb",
+  "gloss": "to put",
+  "tags": "ere,a1"
+ },
+ {
+  "lemma": "usare",
+  "pos": "verb",
+  "gloss": "to use",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "imparare",
+  "pos": "verb",
+  "gloss": "to learn",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "insegnare",
+  "pos": "verb",
+  "gloss": "to teach",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "ricordare",
+  "pos": "verb",
+  "gloss": "to remember",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "dimenticare",
+  "pos": "verb",
+  "gloss": "to forget",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "cominciare",
+  "pos": "verb",
+  "gloss": "to begin",
+  "tags": "are,a1"
+ },
+ {
+  "lemma": "uomo",
+  "pos": "noun",
+  "gloss": "man",
+  "tags": "m,irregular-plural:uomini,a1"
+ },
+ {
+  "lemma": "donna",
+  "pos": "noun",
+  "gloss": "woman",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "bambino",
+  "pos": "noun",
+  "gloss": "child (m)",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "bambina",
+  "pos": "noun",
+  "gloss": "child (f)",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "signore",
+  "pos": "noun",
+  "gloss": "gentleman, Mr.",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "signora",
+  "pos": "noun",
+  "gloss": "lady, Mrs.",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "famiglia",
+  "pos": "noun",
+  "gloss": "family",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "madre",
+  "pos": "noun",
+  "gloss": "mother",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "padre",
+  "pos": "noun",
+  "gloss": "father",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "mamma",
+  "pos": "noun",
+  "gloss": "mom",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "papà",
+  "pos": "noun",
+  "gloss": "dad",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "fratello",
+  "pos": "noun",
+  "gloss": "brother",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "sorella",
+  "pos": "noun",
+  "gloss": "sister",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "figlio",
+  "pos": "noun",
+  "gloss": "son",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "figlia",
+  "pos": "noun",
+  "gloss": "daughter",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "nonno",
+  "pos": "noun",
+  "gloss": "grandfather",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "nonna",
+  "pos": "noun",
+  "gloss": "grandmother",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "zio",
+  "pos": "noun",
+  "gloss": "uncle",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "zia",
+  "pos": "noun",
+  "gloss": "aunt",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "marito",
+  "pos": "noun",
+  "gloss": "husband",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "moglie",
+  "pos": "noun",
+  "gloss": "wife",
+  "tags": "f,irregular-plural:mogli,a1"
+ },
+ {
+  "lemma": "nome",
+  "pos": "noun",
+  "gloss": "name",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "cognome",
+  "pos": "noun",
+  "gloss": "surname",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "giorno",
+  "pos": "noun",
+  "gloss": "day",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "settimana",
+  "pos": "noun",
+  "gloss": "week",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "mese",
+  "pos": "noun",
+  "gloss": "month",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "anno",
+  "pos": "noun",
+  "gloss": "year",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "ora",
+  "pos": "noun",
+  "gloss": "hour; now (adv.)",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "minuto",
+  "pos": "noun",
+  "gloss": "minute",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "momento",
+  "pos": "noun",
+  "gloss": "moment",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "volta",
+  "pos": "noun",
+  "gloss": "time (occurrence)",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "mattina",
+  "pos": "noun",
+  "gloss": "morning",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "pomeriggio",
+  "pos": "noun",
+  "gloss": "afternoon",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "sera",
+  "pos": "noun",
+  "gloss": "evening",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "notte",
+  "pos": "noun",
+  "gloss": "night",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "lunedì",
+  "pos": "noun",
+  "gloss": "Monday",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "martedì",
+  "pos": "noun",
+  "gloss": "Tuesday",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "mercoledì",
+  "pos": "noun",
+  "gloss": "Wednesday",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "giovedì",
+  "pos": "noun",
+  "gloss": "Thursday",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "venerdì",
+  "pos": "noun",
+  "gloss": "Friday",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "sabato",
+  "pos": "noun",
+  "gloss": "Saturday",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "domenica",
+  "pos": "noun",
+  "gloss": "Sunday",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "tempo",
+  "pos": "noun",
+  "gloss": "time; weather",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "cosa",
+  "pos": "noun",
+  "gloss": "thing; what (in questions)",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "lavoro",
+  "pos": "noun",
+  "gloss": "work, job",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "scuola",
+  "pos": "noun",
+  "gloss": "school",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "università",
+  "pos": "noun",
+  "gloss": "university",
+  "tags": "f,invariable,a1"
+ },
+ {
+  "lemma": "studente",
+  "pos": "noun",
+  "gloss": "student (m)",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "studentessa",
+  "pos": "noun",
+  "gloss": "student (f)",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "professore",
+  "pos": "noun",
+  "gloss": "professor, teacher (m)",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "professoressa",
+  "pos": "noun",
+  "gloss": "professor, teacher (f)",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "medico",
+  "pos": "noun",
+  "gloss": "doctor",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "lingua",
+  "pos": "noun",
+  "gloss": "language; tongue",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "parola",
+  "pos": "noun",
+  "gloss": "word",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "domanda",
+  "pos": "noun",
+  "gloss": "question",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "risposta",
+  "pos": "noun",
+  "gloss": "answer",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "città",
+  "pos": "noun",
+  "gloss": "city",
+  "tags": "f,invariable,a1"
+ },
+ {
+  "lemma": "paese",
+  "pos": "noun",
+  "gloss": "country; village",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "via",
+  "pos": "noun",
+  "gloss": "street",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "strada",
+  "pos": "noun",
+  "gloss": "street, road",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "piazza",
+  "pos": "noun",
+  "gloss": "square",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "stazione",
+  "pos": "noun",
+  "gloss": "station",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "treno",
+  "pos": "noun",
+  "gloss": "train",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "autobus",
+  "pos": "noun",
+  "gloss": "bus",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "macchina",
+  "pos": "noun",
+  "gloss": "car",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "aereo",
+  "pos": "noun",
+  "gloss": "airplane",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "biglietto",
+  "pos": "noun",
+  "gloss": "ticket",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "aeroporto",
+  "pos": "noun",
+  "gloss": "airport",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "albergo",
+  "pos": "noun",
+  "gloss": "hotel",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "ristorante",
+  "pos": "noun",
+  "gloss": "restaurant",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "bar",
+  "pos": "noun",
+  "gloss": "café, bar",
+  "tags": "m,invariable,a1,theme:bar"
+ },
+ {
+  "lemma": "negozio",
+  "pos": "noun",
+  "gloss": "shop",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "mercato",
+  "pos": "noun",
+  "gloss": "market",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "supermercato",
+  "pos": "noun",
+  "gloss": "supermarket",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "banca",
+  "pos": "noun",
+  "gloss": "bank",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "ospedale",
+  "pos": "noun",
+  "gloss": "hospital",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "chiesa",
+  "pos": "noun",
+  "gloss": "church",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "museo",
+  "pos": "noun",
+  "gloss": "museum",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "cinema",
+  "pos": "noun",
+  "gloss": "cinema",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "mare",
+  "pos": "noun",
+  "gloss": "sea",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "montagna",
+  "pos": "noun",
+  "gloss": "mountain",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "sole",
+  "pos": "noun",
+  "gloss": "sun",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "pioggia",
+  "pos": "noun",
+  "gloss": "rain",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "vento",
+  "pos": "noun",
+  "gloss": "wind",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "neve",
+  "pos": "noun",
+  "gloss": "snow",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "albero",
+  "pos": "noun",
+  "gloss": "tree",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "fiore",
+  "pos": "noun",
+  "gloss": "flower",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "gatto",
+  "pos": "noun",
+  "gloss": "cat",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "cane",
+  "pos": "noun",
+  "gloss": "dog",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "animale",
+  "pos": "noun",
+  "gloss": "animal",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "pane",
+  "pos": "noun",
+  "gloss": "bread",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "latte",
+  "pos": "noun",
+  "gloss": "milk",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "vino",
+  "pos": "noun",
+  "gloss": "wine",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "birra",
+  "pos": "noun",
+  "gloss": "beer",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "tè",
+  "pos": "noun",
+  "gloss": "tea",
+  "tags": "m,invariable,a1,theme:bar"
+ },
+ {
+  "lemma": "cappuccino",
+  "pos": "noun",
+  "gloss": "cappuccino",
+  "tags": "m,a1,theme:bar"
+ },
+ {
+  "lemma": "cornetto",
+  "pos": "noun",
+  "gloss": "croissant",
+  "tags": "m,a1,theme:bar"
+ },
+ {
+  "lemma": "zucchero",
+  "pos": "noun",
+  "gloss": "sugar",
+  "tags": "m,a1,theme:bar"
+ },
+ {
+  "lemma": "conto",
+  "pos": "noun",
+  "gloss": "bill, check",
+  "tags": "m,a1,theme:bar"
+ },
+ {
+  "lemma": "pasta",
+  "pos": "noun",
+  "gloss": "pasta; pastry",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "pizza",
+  "pos": "noun",
+  "gloss": "pizza",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "carne",
+  "pos": "noun",
+  "gloss": "meat",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "pesce",
+  "pos": "noun",
+  "gloss": "fish",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "uovo",
+  "pos": "noun",
+  "gloss": "egg",
+  "tags": "m,irregular-plural:uova(f),a1"
+ },
+ {
+  "lemma": "formaggio",
+  "pos": "noun",
+  "gloss": "cheese",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "frutta",
+  "pos": "noun",
+  "gloss": "fruit",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "verdura",
+  "pos": "noun",
+  "gloss": "vegetables",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "mela",
+  "pos": "noun",
+  "gloss": "apple",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "pomodoro",
+  "pos": "noun",
+  "gloss": "tomato",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "insalata",
+  "pos": "noun",
+  "gloss": "salad",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "dolce",
+  "pos": "noun",
+  "gloss": "dessert, sweet",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "gelato",
+  "pos": "noun",
+  "gloss": "ice cream",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "colazione",
+  "pos": "noun",
+  "gloss": "breakfast",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "pranzo",
+  "pos": "noun",
+  "gloss": "lunch",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "cena",
+  "pos": "noun",
+  "gloss": "dinner",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "cucina",
+  "pos": "noun",
+  "gloss": "kitchen; cuisine",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "camera",
+  "pos": "noun",
+  "gloss": "bedroom, room",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "bagno",
+  "pos": "noun",
+  "gloss": "bathroom",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "stanza",
+  "pos": "noun",
+  "gloss": "room",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "porta",
+  "pos": "noun",
+  "gloss": "door",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "finestra",
+  "pos": "noun",
+  "gloss": "window",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "tavolo",
+  "pos": "noun",
+  "gloss": "table",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "sedia",
+  "pos": "noun",
+  "gloss": "chair",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "letto",
+  "pos": "noun",
+  "gloss": "bed",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "divano",
+  "pos": "noun",
+  "gloss": "sofa",
+  "tags": "m,a1,theme:furniture"
+ },
+ {
+  "lemma": "chiave",
+  "pos": "noun",
+  "gloss": "key",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "telefono",
+  "pos": "noun",
+  "gloss": "telephone",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "cellulare",
+  "pos": "noun",
+  "gloss": "mobile phone",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "computer",
+  "pos": "noun",
+  "gloss": "computer",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "televisione",
+  "pos": "noun",
+  "gloss": "television",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "giornale",
+  "pos": "noun",
+  "gloss": "newspaper",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "foto",
+  "pos": "noun",
+  "gloss": "photo",
+  "tags": "f,invariable,a1"
+ },
+ {
+  "lemma": "musica",
+  "pos": "noun",
+  "gloss": "music",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "film",
+  "pos": "noun",
+  "gloss": "movie",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "soldi",
+  "pos": "noun",
+  "gloss": "money",
+  "tags": "m,plural-only,a1"
+ },
+ {
+  "lemma": "euro",
+  "pos": "noun",
+  "gloss": "euro",
+  "tags": "m,invariable,a1"
+ },
+ {
+  "lemma": "prezzo",
+  "pos": "noun",
+  "gloss": "price",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "borsa",
+  "pos": "noun",
+  "gloss": "bag",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "vestito",
+  "pos": "noun",
+  "gloss": "dress; suit",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "scarpa",
+  "pos": "noun",
+  "gloss": "shoe",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "camicia",
+  "pos": "noun",
+  "gloss": "shirt",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "pantaloni",
+  "pos": "noun",
+  "gloss": "trousers",
+  "tags": "m,plural-only,a1"
+ },
+ {
+  "lemma": "giacca",
+  "pos": "noun",
+  "gloss": "jacket",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "testa",
+  "pos": "noun",
+  "gloss": "head",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "occhio",
+  "pos": "noun",
+  "gloss": "eye",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "mano",
+  "pos": "noun",
+  "gloss": "hand",
+  "tags": "f,irregular-plural:mani,a1"
+ },
+ {
+  "lemma": "braccio",
+  "pos": "noun",
+  "gloss": "arm",
+  "tags": "m,irregular-plural:braccia(f),a1"
+ },
+ {
+  "lemma": "gamba",
+  "pos": "noun",
+  "gloss": "leg",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "piede",
+  "pos": "noun",
+  "gloss": "foot",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "bocca",
+  "pos": "noun",
+  "gloss": "mouth",
+  "tags": "f,a1"
+ },
+ {
+  "lemma": "cuore",
+  "pos": "noun",
+  "gloss": "heart",
+  "tags": "m,a1"
+ },
+ {
+  "lemma": "grande",
+  "pos": "adj",
+  "gloss": "big, great",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "piccolo",
+  "pos": "adj",
+  "gloss": "small",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "bello",
+  "pos": "adj",
+  "gloss": "beautiful",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "brutto",
+  "pos": "adj",
+  "gloss": "ugly, bad",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "buono",
+  "pos": "adj",
+  "gloss": "good",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "cattivo",
+  "pos": "adj",
+  "gloss": "bad, mean",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "nuovo",
+  "pos": "adj",
+  "gloss": "new",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "vecchio",
+  "pos": "adj",
+  "gloss": "old",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "giovane",
+  "pos": "adj",
+  "gloss": "young",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "alto",
+  "pos": "adj",
+  "gloss": "tall, high",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "basso",
+  "pos": "adj",
+  "gloss": "short, low",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "lungo",
+  "pos": "adj",
+  "gloss": "long",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "corto",
+  "pos": "adj",
+  "gloss": "short (length)",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "caldo",
+  "pos": "adj",
+  "gloss": "hot, warm",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "freddo",
+  "pos": "adj",
+  "gloss": "cold",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "aperto",
+  "pos": "adj",
+  "gloss": "open",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "chiuso",
+  "pos": "adj",
+  "gloss": "closed",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "pieno",
+  "pos": "adj",
+  "gloss": "full",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "vuoto",
+  "pos": "adj",
+  "gloss": "empty",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "facile",
+  "pos": "adj",
+  "gloss": "easy",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "difficile",
+  "pos": "adj",
+  "gloss": "difficult",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "importante",
+  "pos": "adj",
+  "gloss": "important",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "interessante",
+  "pos": "adj",
+  "gloss": "interesting",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "felice",
+  "pos": "adj",
+  "gloss": "happy",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "triste",
+  "pos": "adj",
+  "gloss": "sad",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "stanco",
+  "pos": "adj",
+  "gloss": "tired",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "contento",
+  "pos": "adj",
+  "gloss": "glad, pleased",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "libero",
+  "pos": "adj",
+  "gloss": "free",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "occupato",
+  "pos": "adj",
+  "gloss": "busy, occupied",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "pronto",
+  "pos": "adj",
+  "gloss": "ready; hello (phone)",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "stesso",
+  "pos": "adj",
+  "gloss": "same",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "altro",
+  "pos": "adj",
+  "gloss": "other",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "primo",
+  "pos": "adj",
+  "gloss": "first",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "ultimo",
+  "pos": "adj",
+  "gloss": "last",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "prossimo",
+  "pos": "adj",
+  "gloss": "next",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "rosso",
+  "pos": "adj",
+  "gloss": "red",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "bianco",
+  "pos": "adj",
+  "gloss": "white",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "nero",
+  "pos": "adj",
+  "gloss": "black",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "verde",
+  "pos": "adj",
+  "gloss": "green",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "blu",
+  "pos": "adj",
+  "gloss": "blue",
+  "tags": "invariable,a1"
+ },
+ {
+  "lemma": "giallo",
+  "pos": "adj",
+  "gloss": "yellow",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "italiano",
+  "pos": "adj",
+  "gloss": "Italian",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "inglese",
+  "pos": "adj",
+  "gloss": "English",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "francese",
+  "pos": "adj",
+  "gloss": "French",
+  "tags": "e-class,a1"
+ },
+ {
+  "lemma": "tedesco",
+  "pos": "adj",
+  "gloss": "German",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "spagnolo",
+  "pos": "adj",
+  "gloss": "Spanish",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "russo",
+  "pos": "adj",
+  "gloss": "Russian",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "austriaco",
+  "pos": "adj",
+  "gloss": "Austrian",
+  "tags": "o-class,a1"
+ },
+ {
+  "lemma": "mio",
+  "pos": "adj",
+  "gloss": "my",
+  "tags": "possessive,a1"
+ },
+ {
+  "lemma": "tuo",
+  "pos": "adj",
+  "gloss": "your (sg)",
+  "tags": "possessive,a1"
+ },
+ {
+  "lemma": "suo",
+  "pos": "adj",
+  "gloss": "his/her; your (formal)",
+  "tags": "possessive,a1"
+ },
+ {
+  "lemma": "nostro",
+  "pos": "adj",
+  "gloss": "our",
+  "tags": "possessive,a1"
+ },
+ {
+  "lemma": "vostro",
+  "pos": "adj",
+  "gloss": "your (pl)",
+  "tags": "possessive,a1"
+ },
+ {
+  "lemma": "buonanotte",
+  "pos": "intj",
+  "gloss": "good night",
+  "tags": "a1"
+ },
+ {
+  "lemma": "salve",
+  "pos": "intj",
+  "gloss": "hello (neutral)",
+  "tags": "a1"
+ },
+ {
+  "lemma": "certo",
+  "pos": "adv",
+  "gloss": "certainly, sure",
+  "tags": "a1"
+ },
+ {
+  "lemma": "forse",
+  "pos": "adv",
+  "gloss": "maybe",
+  "tags": "a1"
+ },
+ {
+  "lemma": "subito",
+  "pos": "adv",
+  "gloss": "right away",
+  "tags": "a1"
+ },
+ {
+  "lemma": "presto",
+  "pos": "adv",
+  "gloss": "soon, early",
+  "tags": "a1"
+ },
+ {
+  "lemma": "tardi",
+  "pos": "adv",
+  "gloss": "late",
+  "tags": "a1"
+ },
+ {
+  "lemma": "insieme",
+  "pos": "adv",
+  "gloss": "together",
+  "tags": "a1"
+ },
+ {
+  "lemma": "vicino",
+  "pos": "adv",
+  "gloss": "near",
+  "tags": "a1"
+ },
+ {
+  "lemma": "lontano",
+  "pos": "adv",
+  "gloss": "far",
+  "tags": "a1"
+ },
+ {
+  "lemma": "sopra",
+  "pos": "prep",
+  "gloss": "above, on top of",
+  "tags": "a1"
+ },
+ {
+  "lemma": "sotto",
+  "pos": "prep",
+  "gloss": "under",
+  "tags": "a1"
+ },
+ {
+  "lemma": "davanti",
+  "pos": "adv",
+  "gloss": "in front",
+  "tags": "a1"
+ },
+ {
+  "lemma": "dietro",
+  "pos": "prep",
+  "gloss": "behind",
+  "tags": "a1"
+ },
+ {
+  "lemma": "a destra",
+  "pos": "phrase",
+  "gloss": "to the right",
+  "tags": "a1,chunk"
+ },
+ {
+  "lemma": "a sinistra",
+  "pos": "phrase",
+  "gloss": "to the left",
+  "tags": "a1,chunk"
+ },
+ {
+  "lemma": "dritto",
+  "pos": "adv",
+  "gloss": "straight ahead",
+  "tags": "a1"
+ },
+ {
+  "lemma": "quale",
+  "pos": "pron",
+  "gloss": "which",
+  "tags": "a1"
+ },
+ {
+  "lemma": "ogni",
+  "pos": "adj",
+  "gloss": "every",
+  "tags": "invariable,a1"
+ },
+ {
+  "lemma": "qualche",
+  "pos": "adj",
+  "gloss": "some, a few",
+  "tags": "invariable,a2"
+ },
+ {
+  "lemma": "nessuno",
+  "pos": "pron",
+  "gloss": "nobody, none",
+  "tags": "a2"
+ },
+ {
+  "lemma": "qualcuno",
+  "pos": "pron",
+  "gloss": "someone",
+  "tags": "a2"
+ },
+ {
+  "lemma": "alzarsi",
+  "pos": "verb",
+  "gloss": "to get up",
+  "tags": "are,reflexive,a2"
+ },
+ {
+  "lemma": "svegliarsi",
+  "pos": "verb",
+  "gloss": "to wake up",
+  "tags": "are,reflexive,a2"
+ },
+ {
+  "lemma": "lavarsi",
+  "pos": "verb",
+  "gloss": "to wash oneself",
+  "tags": "are,reflexive,a2"
+ },
+ {
+  "lemma": "vestirsi",
+  "pos": "verb",
+  "gloss": "to get dressed",
+  "tags": "ire,reflexive,a2"
+ },
+ {
+  "lemma": "divertirsi",
+  "pos": "verb",
+  "gloss": "to have fun",
+  "tags": "ire,reflexive,a2"
+ },
+ {
+  "lemma": "riposarsi",
+  "pos": "verb",
+  "gloss": "to rest",
+  "tags": "are,reflexive,a2"
+ },
+ {
+  "lemma": "sentirsi",
+  "pos": "verb",
+  "gloss": "to feel (well/ill)",
+  "tags": "ire,reflexive,a2"
+ },
+ {
+  "lemma": "fermarsi",
+  "pos": "verb",
+  "gloss": "to stop (oneself)",
+  "tags": "are,reflexive,a2"
+ },
+ {
+  "lemma": "sposarsi",
+  "pos": "verb",
+  "gloss": "to get married",
+  "tags": "are,reflexive,a2"
+ },
+ {
+  "lemma": "preoccuparsi",
+  "pos": "verb",
+  "gloss": "to worry",
+  "tags": "are,reflexive,a2"
+ },
+ {
+  "lemma": "provare",
+  "pos": "verb",
+  "gloss": "to try; to try on",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "succedere",
+  "pos": "verb",
+  "gloss": "to happen",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "diventare",
+  "pos": "verb",
+  "gloss": "to become",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "restare",
+  "pos": "verb",
+  "gloss": "to remain",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "rimanere",
+  "pos": "verb",
+  "gloss": "to remain, stay",
+  "tags": "irregular,a2"
+ },
+ {
+  "lemma": "salire",
+  "pos": "verb",
+  "gloss": "to go up, get on",
+  "tags": "irregular,a2"
+ },
+ {
+  "lemma": "scendere",
+  "pos": "verb",
+  "gloss": "to go down, get off",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "correre",
+  "pos": "verb",
+  "gloss": "to run",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "camminare",
+  "pos": "verb",
+  "gloss": "to walk",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "viaggiare",
+  "pos": "verb",
+  "gloss": "to travel",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "visitare",
+  "pos": "verb",
+  "gloss": "to visit",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "prenotare",
+  "pos": "verb",
+  "gloss": "to book, reserve",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "ordinare",
+  "pos": "verb",
+  "gloss": "to order",
+  "tags": "are,a2,theme:bar"
+ },
+ {
+  "lemma": "offrire",
+  "pos": "verb",
+  "gloss": "to offer, treat",
+  "tags": "ire,a2"
+ },
+ {
+  "lemma": "invitare",
+  "pos": "verb",
+  "gloss": "to invite",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "incontrare",
+  "pos": "verb",
+  "gloss": "to meet",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "telefonare",
+  "pos": "verb",
+  "gloss": "to phone",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "mandare",
+  "pos": "verb",
+  "gloss": "to send",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "ricevere",
+  "pos": "verb",
+  "gloss": "to receive",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "regalare",
+  "pos": "verb",
+  "gloss": "to give as a gift",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "vendere",
+  "pos": "verb",
+  "gloss": "to sell",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "perdere",
+  "pos": "verb",
+  "gloss": "to lose; to miss (train)",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "vincere",
+  "pos": "verb",
+  "gloss": "to win",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "decidere",
+  "pos": "verb",
+  "gloss": "to decide",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "scegliere",
+  "pos": "verb",
+  "gloss": "to choose",
+  "tags": "irregular,a2"
+ },
+ {
+  "lemma": "preparare",
+  "pos": "verb",
+  "gloss": "to prepare",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "pulire",
+  "pos": "verb",
+  "gloss": "to clean",
+  "tags": "ire,isc,a2"
+ },
+ {
+  "lemma": "lavare",
+  "pos": "verb",
+  "gloss": "to wash",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "cambiare",
+  "pos": "verb",
+  "gloss": "to change",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "spiegare",
+  "pos": "verb",
+  "gloss": "to explain",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "raccontare",
+  "pos": "verb",
+  "gloss": "to tell (a story)",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "significare",
+  "pos": "verb",
+  "gloss": "to mean",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "sembrare",
+  "pos": "verb",
+  "gloss": "to seem",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "guidare",
+  "pos": "verb",
+  "gloss": "to drive",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "parcheggiare",
+  "pos": "verb",
+  "gloss": "to park",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "affittare",
+  "pos": "verb",
+  "gloss": "to rent",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "costruire",
+  "pos": "verb",
+  "gloss": "to build",
+  "tags": "ire,isc,a2"
+ },
+ {
+  "lemma": "nascere",
+  "pos": "verb",
+  "gloss": "to be born",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "morire",
+  "pos": "verb",
+  "gloss": "to die",
+  "tags": "irregular,a2"
+ },
+ {
+  "lemma": "crescere",
+  "pos": "verb",
+  "gloss": "to grow",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "sperare",
+  "pos": "verb",
+  "gloss": "to hope",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "desiderare",
+  "pos": "verb",
+  "gloss": "to wish, desire",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "bastare",
+  "pos": "verb",
+  "gloss": "to be enough",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "servire",
+  "pos": "verb",
+  "gloss": "to serve; to be needed",
+  "tags": "ire,a2"
+ },
+ {
+  "lemma": "mancare",
+  "pos": "verb",
+  "gloss": "to be missing; to miss",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "piangere",
+  "pos": "verb",
+  "gloss": "to cry",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "ridere",
+  "pos": "verb",
+  "gloss": "to laugh",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "sorridere",
+  "pos": "verb",
+  "gloss": "to smile",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "ballare",
+  "pos": "verb",
+  "gloss": "to dance",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "cantare",
+  "pos": "verb",
+  "gloss": "to sing",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "dipingere",
+  "pos": "verb",
+  "gloss": "to paint",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "disegnare",
+  "pos": "verb",
+  "gloss": "to draw",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "nuotare",
+  "pos": "verb",
+  "gloss": "to swim",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "sciare",
+  "pos": "verb",
+  "gloss": "to ski",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "cadere",
+  "pos": "verb",
+  "gloss": "to fall",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "rompere",
+  "pos": "verb",
+  "gloss": "to break",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "riparare",
+  "pos": "verb",
+  "gloss": "to repair",
+  "tags": "are,a2"
+ },
+ {
+  "lemma": "accendere",
+  "pos": "verb",
+  "gloss": "to turn on, light",
+  "tags": "ere,a2"
+ },
+ {
+  "lemma": "spegnere",
+  "pos": "verb",
+  "gloss": "to turn off",
+  "tags": "irregular,a2"
+ },
+ {
+  "lemma": "colazione, fare",
+  "pos": "phrase",
+  "gloss": "to have breakfast (fare colazione)",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "fare la spesa",
+  "pos": "phrase",
+  "gloss": "to do the grocery shopping",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "fare una passeggiata",
+  "pos": "phrase",
+  "gloss": "to take a walk",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "avere fame",
+  "pos": "phrase",
+  "gloss": "to be hungry",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "avere sete",
+  "pos": "phrase",
+  "gloss": "to be thirsty",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "avere paura",
+  "pos": "phrase",
+  "gloss": "to be afraid",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "avere ragione",
+  "pos": "phrase",
+  "gloss": "to be right",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "avere bisogno di",
+  "pos": "phrase",
+  "gloss": "to need",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "mi dispiace",
+  "pos": "phrase",
+  "gloss": "I'm sorry",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "non lo so",
+  "pos": "phrase",
+  "gloss": "I don't know",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "secondo me",
+  "pos": "phrase",
+  "gloss": "in my opinion",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "d'accordo",
+  "pos": "phrase",
+  "gloss": "agreed, okay",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "peccato",
+  "pos": "intj",
+  "gloss": "what a pity",
+  "tags": "a2"
+ },
+ {
+  "lemma": "auguri",
+  "pos": "intj",
+  "gloss": "best wishes",
+  "tags": "a2"
+ },
+ {
+  "lemma": "benvenuto",
+  "pos": "intj",
+  "gloss": "welcome",
+  "tags": "a2"
+ },
+ {
+  "lemma": "attenzione",
+  "pos": "intj",
+  "gloss": "attention, careful",
+  "tags": "a2"
+ },
+ {
+  "lemma": "aiuto",
+  "pos": "noun",
+  "gloss": "help",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "problema",
+  "pos": "noun",
+  "gloss": "problem",
+  "tags": "m,-a-masc,a2"
+ },
+ {
+  "lemma": "idea",
+  "pos": "noun",
+  "gloss": "idea",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "esempio",
+  "pos": "noun",
+  "gloss": "example",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "storia",
+  "pos": "noun",
+  "gloss": "history, story",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "vita",
+  "pos": "noun",
+  "gloss": "life",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "morte",
+  "pos": "noun",
+  "gloss": "death",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "amore",
+  "pos": "noun",
+  "gloss": "love",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "pace",
+  "pos": "noun",
+  "gloss": "peace",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "guerra",
+  "pos": "noun",
+  "gloss": "war",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "mondo",
+  "pos": "noun",
+  "gloss": "world",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "terra",
+  "pos": "noun",
+  "gloss": "earth, land",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "cielo",
+  "pos": "noun",
+  "gloss": "sky",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "luna",
+  "pos": "noun",
+  "gloss": "moon",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "stella",
+  "pos": "noun",
+  "gloss": "star",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "fuoco",
+  "pos": "noun",
+  "gloss": "fire",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "aria",
+  "pos": "noun",
+  "gloss": "air",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "luce",
+  "pos": "noun",
+  "gloss": "light",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "colore",
+  "pos": "noun",
+  "gloss": "color",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "numero",
+  "pos": "noun",
+  "gloss": "number",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "lettera",
+  "pos": "noun",
+  "gloss": "letter",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "messaggio",
+  "pos": "noun",
+  "gloss": "message",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "regalo",
+  "pos": "noun",
+  "gloss": "gift",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "festa",
+  "pos": "noun",
+  "gloss": "party, holiday",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "compleanno",
+  "pos": "noun",
+  "gloss": "birthday",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "vacanza",
+  "pos": "noun",
+  "gloss": "vacation",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "viaggio",
+  "pos": "noun",
+  "gloss": "trip",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "valigia",
+  "pos": "noun",
+  "gloss": "suitcase",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "passaporto",
+  "pos": "noun",
+  "gloss": "passport",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "documento",
+  "pos": "noun",
+  "gloss": "document, ID",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "ufficio",
+  "pos": "noun",
+  "gloss": "office",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "azienda",
+  "pos": "noun",
+  "gloss": "company",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "collega",
+  "pos": "noun",
+  "gloss": "colleague",
+  "tags": "m/f,a2"
+ },
+ {
+  "lemma": "riunione",
+  "pos": "noun",
+  "gloss": "meeting",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "stipendio",
+  "pos": "noun",
+  "gloss": "salary",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "salute",
+  "pos": "noun",
+  "gloss": "health",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "febbre",
+  "pos": "noun",
+  "gloss": "fever",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "medicina",
+  "pos": "noun",
+  "gloss": "medicine",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "farmacia",
+  "pos": "noun",
+  "gloss": "pharmacy",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "dolore",
+  "pos": "noun",
+  "gloss": "pain",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "sport",
+  "pos": "noun",
+  "gloss": "sport",
+  "tags": "m,invariable,a2"
+ },
+ {
+  "lemma": "calcio",
+  "pos": "noun",
+  "gloss": "football, soccer",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "partita",
+  "pos": "noun",
+  "gloss": "match, game",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "squadra",
+  "pos": "noun",
+  "gloss": "team",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "piscina",
+  "pos": "noun",
+  "gloss": "swimming pool",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "spiaggia",
+  "pos": "noun",
+  "gloss": "beach",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "isola",
+  "pos": "noun",
+  "gloss": "island",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "fiume",
+  "pos": "noun",
+  "gloss": "river",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "lago",
+  "pos": "noun",
+  "gloss": "lake",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "bosco",
+  "pos": "noun",
+  "gloss": "woods, forest",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "campagna",
+  "pos": "noun",
+  "gloss": "countryside",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "giardino",
+  "pos": "noun",
+  "gloss": "garden",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "parco",
+  "pos": "noun",
+  "gloss": "park",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "ponte",
+  "pos": "noun",
+  "gloss": "bridge",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "centro",
+  "pos": "noun",
+  "gloss": "center, downtown",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "periferia",
+  "pos": "noun",
+  "gloss": "outskirts",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "palazzo",
+  "pos": "noun",
+  "gloss": "building, palace",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "appartamento",
+  "pos": "noun",
+  "gloss": "apartment",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "ascensore",
+  "pos": "noun",
+  "gloss": "elevator",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "scala",
+  "pos": "noun",
+  "gloss": "staircase; ladder",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "piano",
+  "pos": "noun",
+  "gloss": "floor, storey",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "vicino di casa",
+  "pos": "phrase",
+  "gloss": "neighbor",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "affitto",
+  "pos": "noun",
+  "gloss": "rent",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "bolletta",
+  "pos": "noun",
+  "gloss": "utility bill",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "cameriere",
+  "pos": "noun",
+  "gloss": "waiter",
+  "tags": "m,a2,theme:bar"
+ },
+ {
+  "lemma": "cuoco",
+  "pos": "noun",
+  "gloss": "cook, chef",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "menu",
+  "pos": "noun",
+  "gloss": "menu",
+  "tags": "m,invariable,a2,theme:bar"
+ },
+ {
+  "lemma": "prenotazione",
+  "pos": "noun",
+  "gloss": "reservation",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "antipasto",
+  "pos": "noun",
+  "gloss": "starter",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "primo piatto",
+  "pos": "phrase",
+  "gloss": "first course",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "secondo piatto",
+  "pos": "phrase",
+  "gloss": "main course",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "contorno",
+  "pos": "noun",
+  "gloss": "side dish",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "mancia",
+  "pos": "noun",
+  "gloss": "tip",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "bottiglia",
+  "pos": "noun",
+  "gloss": "bottle",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "bicchiere",
+  "pos": "noun",
+  "gloss": "glass",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "tazza",
+  "pos": "noun",
+  "gloss": "cup",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "piatto",
+  "pos": "noun",
+  "gloss": "plate, dish",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "coltello",
+  "pos": "noun",
+  "gloss": "knife",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "forchetta",
+  "pos": "noun",
+  "gloss": "fork",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "cucchiaio",
+  "pos": "noun",
+  "gloss": "spoon",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "sale",
+  "pos": "noun",
+  "gloss": "salt",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "pepe",
+  "pos": "noun",
+  "gloss": "pepper",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "olio",
+  "pos": "noun",
+  "gloss": "oil",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "burro",
+  "pos": "noun",
+  "gloss": "butter",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "riso",
+  "pos": "noun",
+  "gloss": "rice",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "zuppa",
+  "pos": "noun",
+  "gloss": "soup",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "panino",
+  "pos": "noun",
+  "gloss": "sandwich",
+  "tags": "m,a2,theme:bar"
+ },
+ {
+  "lemma": "succo",
+  "pos": "noun",
+  "gloss": "juice",
+  "tags": "m,a2,theme:bar"
+ },
+ {
+  "lemma": "aranciata",
+  "pos": "noun",
+  "gloss": "orangeade",
+  "tags": "f,a2,theme:bar"
+ },
+ {
+  "lemma": "limone",
+  "pos": "noun",
+  "gloss": "lemon",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "arancia",
+  "pos": "noun",
+  "gloss": "orange",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "banana",
+  "pos": "noun",
+  "gloss": "banana",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "uva",
+  "pos": "noun",
+  "gloss": "grapes",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "patata",
+  "pos": "noun",
+  "gloss": "potato",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "cipolla",
+  "pos": "noun",
+  "gloss": "onion",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "aglio",
+  "pos": "noun",
+  "gloss": "garlic",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "fungo",
+  "pos": "noun",
+  "gloss": "mushroom",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "pollo",
+  "pos": "noun",
+  "gloss": "chicken",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "maiale",
+  "pos": "noun",
+  "gloss": "pork; pig",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "manzo",
+  "pos": "noun",
+  "gloss": "beef",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "prosciutto",
+  "pos": "noun",
+  "gloss": "ham",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "torta",
+  "pos": "noun",
+  "gloss": "cake",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "biscotto",
+  "pos": "noun",
+  "gloss": "cookie",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "cioccolato",
+  "pos": "noun",
+  "gloss": "chocolate",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "maglietta",
+  "pos": "noun",
+  "gloss": "t-shirt",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "maglione",
+  "pos": "noun",
+  "gloss": "sweater",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "cappotto",
+  "pos": "noun",
+  "gloss": "coat",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "gonna",
+  "pos": "noun",
+  "gloss": "skirt",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "cappello",
+  "pos": "noun",
+  "gloss": "hat",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "occhiali",
+  "pos": "noun",
+  "gloss": "glasses",
+  "tags": "m,plural-only,a2"
+ },
+ {
+  "lemma": "orologio",
+  "pos": "noun",
+  "gloss": "watch, clock",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "anello",
+  "pos": "noun",
+  "gloss": "ring",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "taglia",
+  "pos": "noun",
+  "gloss": "size (clothes)",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "sconto",
+  "pos": "noun",
+  "gloss": "discount",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "cassa",
+  "pos": "noun",
+  "gloss": "checkout, till",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "carta di credito",
+  "pos": "phrase",
+  "gloss": "credit card",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "contanti",
+  "pos": "noun",
+  "gloss": "cash",
+  "tags": "m,plural-only,a2"
+ },
+ {
+  "lemma": "capelli",
+  "pos": "noun",
+  "gloss": "hair",
+  "tags": "m,plural-only,a2"
+ },
+ {
+  "lemma": "naso",
+  "pos": "noun",
+  "gloss": "nose",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "orecchio",
+  "pos": "noun",
+  "gloss": "ear",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "dente",
+  "pos": "noun",
+  "gloss": "tooth",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "schiena",
+  "pos": "noun",
+  "gloss": "back",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "stomaco",
+  "pos": "noun",
+  "gloss": "stomach",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "pelle",
+  "pos": "noun",
+  "gloss": "skin",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "voce",
+  "pos": "noun",
+  "gloss": "voice",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "uccello",
+  "pos": "noun",
+  "gloss": "bird",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "cavallo",
+  "pos": "noun",
+  "gloss": "horse",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "mucca",
+  "pos": "noun",
+  "gloss": "cow",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "pecora",
+  "pos": "noun",
+  "gloss": "sheep",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "topo",
+  "pos": "noun",
+  "gloss": "mouse",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "veloce",
+  "pos": "adj",
+  "gloss": "fast",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "lento",
+  "pos": "adj",
+  "gloss": "slow",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "forte",
+  "pos": "adj",
+  "gloss": "strong; loud",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "debole",
+  "pos": "adj",
+  "gloss": "weak",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "ricco",
+  "pos": "adj",
+  "gloss": "rich",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "povero",
+  "pos": "adj",
+  "gloss": "poor",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "caro",
+  "pos": "adj",
+  "gloss": "expensive; dear",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "economico",
+  "pos": "adj",
+  "gloss": "cheap",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "gratis",
+  "pos": "adj",
+  "gloss": "free of charge",
+  "tags": "invariable,a2"
+ },
+ {
+  "lemma": "pulito",
+  "pos": "adj",
+  "gloss": "clean",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "sporco",
+  "pos": "adj",
+  "gloss": "dirty",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "pericoloso",
+  "pos": "adj",
+  "gloss": "dangerous",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "sicuro",
+  "pos": "adj",
+  "gloss": "safe; sure",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "tranquillo",
+  "pos": "adj",
+  "gloss": "calm, quiet",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "rumoroso",
+  "pos": "adj",
+  "gloss": "noisy",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "famoso",
+  "pos": "adj",
+  "gloss": "famous",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "simpatico",
+  "pos": "adj",
+  "gloss": "nice, likeable",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "antipatico",
+  "pos": "adj",
+  "gloss": "unpleasant",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "gentile",
+  "pos": "adj",
+  "gloss": "kind",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "intelligente",
+  "pos": "adj",
+  "gloss": "intelligent",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "divertente",
+  "pos": "adj",
+  "gloss": "funny, fun",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "noioso",
+  "pos": "adj",
+  "gloss": "boring",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "strano",
+  "pos": "adj",
+  "gloss": "strange",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "normale",
+  "pos": "adj",
+  "gloss": "normal",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "speciale",
+  "pos": "adj",
+  "gloss": "special",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "possibile",
+  "pos": "adj",
+  "gloss": "possible",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "impossibile",
+  "pos": "adj",
+  "gloss": "impossible",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "vero",
+  "pos": "adj",
+  "gloss": "true",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "falso",
+  "pos": "adj",
+  "gloss": "false",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "giusto",
+  "pos": "adj",
+  "gloss": "right, correct",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "sbagliato",
+  "pos": "adj",
+  "gloss": "wrong",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "pesante",
+  "pos": "adj",
+  "gloss": "heavy",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "leggero",
+  "pos": "adj",
+  "gloss": "light (weight)",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "largo",
+  "pos": "adj",
+  "gloss": "wide",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "stretto",
+  "pos": "adj",
+  "gloss": "narrow, tight",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "dolce",
+  "pos": "adj",
+  "gloss": "sweet",
+  "tags": "e-class,a2"
+ },
+ {
+  "lemma": "salato",
+  "pos": "adj",
+  "gloss": "salty",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "amaro",
+  "pos": "adj",
+  "gloss": "bitter",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "fresco",
+  "pos": "adj",
+  "gloss": "fresh, cool",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "malato",
+  "pos": "adj",
+  "gloss": "sick",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "sano",
+  "pos": "adj",
+  "gloss": "healthy",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "sposato",
+  "pos": "adj",
+  "gloss": "married",
+  "tags": "o-class,a2"
+ },
+ {
+  "lemma": "single",
+  "pos": "adj",
+  "gloss": "single",
+  "tags": "invariable,a2"
+ },
+ {
+  "lemma": "insieme a",
+  "pos": "phrase",
+  "gloss": "together with",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "purtroppo",
+  "pos": "adv",
+  "gloss": "unfortunately",
+  "tags": "a2"
+ },
+ {
+  "lemma": "finalmente",
+  "pos": "adv",
+  "gloss": "finally",
+  "tags": "a2"
+ },
+ {
+  "lemma": "veramente",
+  "pos": "adv",
+  "gloss": "really",
+  "tags": "a2"
+ },
+ {
+  "lemma": "quasi",
+  "pos": "adv",
+  "gloss": "almost",
+  "tags": "a2"
+ },
+ {
+  "lemma": "abbastanza",
+  "pos": "adv",
+  "gloss": "enough, quite",
+  "tags": "a2"
+ },
+ {
+  "lemma": "piuttosto",
+  "pos": "adv",
+  "gloss": "rather",
+  "tags": "a2"
+ },
+ {
+  "lemma": "soprattutto",
+  "pos": "adv",
+  "gloss": "above all",
+  "tags": "a2"
+ },
+ {
+  "lemma": "di solito",
+  "pos": "phrase",
+  "gloss": "usually",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "ogni tanto",
+  "pos": "phrase",
+  "gloss": "every now and then",
+  "tags": "a2,chunk"
+ },
+ {
+  "lemma": "stamattina",
+  "pos": "adv",
+  "gloss": "this morning",
+  "tags": "a2"
+ },
+ {
+  "lemma": "stasera",
+  "pos": "adv",
+  "gloss": "tonight",
+  "tags": "a2"
+ },
+ {
+  "lemma": "dopodomani",
+  "pos": "adv",
+  "gloss": "the day after tomorrow",
+  "tags": "a2"
+ },
+ {
+  "lemma": "fa",
+  "pos": "adv",
+  "gloss": "ago (due anni fa)",
+  "tags": "a2"
+ },
+ {
+  "lemma": "mentre",
+  "pos": "conj",
+  "gloss": "while",
+  "tags": "a2"
+ },
+ {
+  "lemma": "se",
+  "pos": "conj",
+  "gloss": "if",
+  "tags": "a2"
+ },
+ {
+  "lemma": "quindi",
+  "pos": "conj",
+  "gloss": "so, therefore",
+  "tags": "a2"
+ },
+ {
+  "lemma": "allora",
+  "pos": "conj",
+  "gloss": "then, so",
+  "tags": "a2"
+ },
+ {
+  "lemma": "però",
+  "pos": "conj",
+  "gloss": "however, but",
+  "tags": "a2"
+ },
+ {
+  "lemma": "invece",
+  "pos": "adv",
+  "gloss": "instead",
+  "tags": "a2"
+ },
+ {
+  "lemma": "cioè",
+  "pos": "conj",
+  "gloss": "that is, i.e.",
+  "tags": "a2"
+ },
+ {
+  "lemma": "infatti",
+  "pos": "conj",
+  "gloss": "in fact",
+  "tags": "a2"
+ },
+ {
+  "lemma": "gennaio",
+  "pos": "noun",
+  "gloss": "January",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "febbraio",
+  "pos": "noun",
+  "gloss": "February",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "marzo",
+  "pos": "noun",
+  "gloss": "March",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "aprile",
+  "pos": "noun",
+  "gloss": "April",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "maggio",
+  "pos": "noun",
+  "gloss": "May",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "giugno",
+  "pos": "noun",
+  "gloss": "June",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "luglio",
+  "pos": "noun",
+  "gloss": "July",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "agosto",
+  "pos": "noun",
+  "gloss": "August",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "settembre",
+  "pos": "noun",
+  "gloss": "September",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "ottobre",
+  "pos": "noun",
+  "gloss": "October",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "novembre",
+  "pos": "noun",
+  "gloss": "November",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "dicembre",
+  "pos": "noun",
+  "gloss": "December",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "primavera",
+  "pos": "noun",
+  "gloss": "spring",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "estate",
+  "pos": "noun",
+  "gloss": "summer",
+  "tags": "f,a2"
+ },
+ {
+  "lemma": "autunno",
+  "pos": "noun",
+  "gloss": "autumn",
+  "tags": "m,a2"
+ },
+ {
+  "lemma": "inverno",
+  "pos": "noun",
+  "gloss": "winter",
+  "tags": "m,a2"
+ }
 ]
