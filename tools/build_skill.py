@@ -16,7 +16,7 @@ REPO_URL = "https://github.com/REPLACE-ME/ripasso"  # set after publishing
 
 FRONTMATTER = f"""---
 name: ripasso
-description: Learn a language (Italian first) through spaced-repetition conversation. Installs and runs the ripasso app (git repo with FSRS scheduler + SQLite state). Use when the user wants to practice/learn Italian or another ripasso language, start a session, review words, add vocabulary, or says "let's learn <topic>".
+description: Learn a language (Italian first) through spaced-repetition conversation. Installs and runs the ripasso app (git repo with FSRS scheduler + SQLite state). Use when the user wants to practice/learn Italian or another ripasso language, start a session, review words, add vocabulary, or says "let's learn ..." naming any topic or theme.
 ---
 
 # ripasso — setup (run once per machine)

@@ -1,6 +1,6 @@
 ---
 name: ripasso-session
-description: Run a spaced-repetition Italian translation session with the ripasso CLI. Use when the user asks to practice/learn Italian, start a session, review words, or says "let's learn <topic/words>".
+description: Run a spaced-repetition Italian translation session with the ripasso CLI. Use when the user asks to practice/learn Italian, start a session, review words, or says "let's learn ..." naming any topic or theme.
 ---
 
 # ripasso session runbook
