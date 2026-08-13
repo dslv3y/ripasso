@@ -17,7 +17,7 @@ def test_bootstrap_plan(tmp_path):
     con = fresh(tmp_path)
     plan = core.plan_session(con, "u")
     assert len(plan["new_words"]) == 5
-    assert plan["new_topic"]["slug"] == "art-indef"  # no prereqs, sort 1
+    assert plan["new_topic"]["slug"] == "subj-pronouns-drop"  # no prereqs, sort 1
     assert plan["due_words"] == [] and plan["due_topics"] == []
     assert set(plan["whitelist"]) == {w["lemma"] for w in plan["new_words"]}
     # second plan same day: no more new words, no second topic
@@ -50,9 +50,9 @@ def test_record_and_validation(tmp_path):
 
 def test_topic_gating_and_introduce(tmp_path):
     con = fresh(tmp_path)
-    # pres-essere requires subj-pronouns-drop at stability >= 4: not eligible yet
+    # pres-essere requires subj-pronouns-drop at stability >= 4: first eligible is sort 1
     t = core._eligible_new_topic(con, core.get_user(con, "u")["id"])
-    assert t["slug"] == "art-indef"
+    assert t["slug"] == "subj-pronouns-drop"
     # force-introduce imperative as custom rubric
     out = core.introduce_topic(con, "u", "imperative", name="Imperative (tu/voi)",
                                scope="Affirmative tu/voi imperative of regular verbs.")

@@ -13,6 +13,16 @@ sentences and judge translations. All commands run from the repo root:
 (If the repo lives on the user's machine and you are in the cloud, run commands
 via device_bash with `cd` into the repo folder.)
 
+## Language of conduct: Italian-first
+
+Conduct the session in Italian to the maximum the user's current inventory
+allows: framing ("Traduci:"), feedback (Giusto! / Quasi — / No —), transitions,
+and the closing summary labels. The source sentence to translate is English by
+design; everything around it should drift toward Italian as the user grows.
+Grammar explanations start in English for beginners and switch to simple
+Italian once the user's introduced inventory can carry them. Never let
+Italian-first cost comprehension of a *new* rule.
+
 ## Session flow
 
 1. `plan --user <name>` → JSON with `session_id`, `due_words`, `due_topics`,
@@ -25,6 +35,11 @@ via device_bash with `cd` into the repo folder.)
    then weave them into sentences.
 4. **Compose sentences** (default per `guidance.sentences`, adapt down if the
    plan is small): each packs 2–4 due/new words and at most 2 due topics.
+   Every exercise is a COMPLETE SENTENCE (conjugated verb; subject may be
+   pro-dropped) — never a bare noun phrase. The curriculum introduces subject
+   pronouns + essere first precisely so this holds from session 1. A word that
+   cannot yet fit a grammatical sentence (e.g. an infinitive before any tense
+   is known) is deferred, not drilled as a fragment.
    HARD CONSTRAINT: every Italian word in your reference translation must be on
    `whitelist` (or be a new word from this plan). Grammar used must stay within
    `introduced_topics` + the new topic. Self-check each sentence against both

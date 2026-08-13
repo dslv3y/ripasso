@@ -86,11 +86,15 @@ def load_content(con, lang="it"):
     topics = json.loads((CONTENT_DIR / lang / "topics.json").read_text())
     for w in words:
         con.execute(
-            "INSERT OR IGNORE INTO words(lemma,pos,gloss,tags) VALUES(?,?,?,?)",
+            "INSERT INTO words(lemma,pos,gloss,tags) VALUES(?,?,?,?)"
+            " ON CONFLICT(lemma,pos) DO UPDATE SET gloss=excluded.gloss,"
+            " tags=excluded.tags",
             (w["lemma"], w["pos"], w["gloss"], w.get("tags", "")))
     for i, t in enumerate(topics):
         con.execute(
-            "INSERT OR IGNORE INTO topics(slug,name,scope,sort_order) VALUES(?,?,?,?)",
+            "INSERT INTO topics(slug,name,scope,sort_order) VALUES(?,?,?,?)"
+            " ON CONFLICT(slug) DO UPDATE SET name=excluded.name,"
+            " scope=excluded.scope, sort_order=excluded.sort_order",
             (t["slug"], t["name"], t.get("scope", ""), t.get("sort_order", i + 1)))
         con.execute("DELETE FROM topic_prereqs WHERE topic_slug=?", (t["slug"],))
         for p in t.get("prereqs", []):
