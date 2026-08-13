@@ -69,15 +69,12 @@ CREATE INDEX IF NOT EXISTS idx_items_due ON items(user_id, due_at);
 def connect(db_path=None):
     path = Path(db_path) if db_path else DEFAULT_DB
     path.parent.mkdir(parents=True, exist_ok=True)
-    try:
-        con = sqlite3.connect(path)
-        con.executescript(SCHEMA)
-    except sqlite3.OperationalError:
-        # Mounted/FUSE filesystems (e.g. Cowork device bridge) often lack file
-        # locking. Single-writer app -> nolock is safe.
-        con = sqlite3.connect(f"file:{path}?nolock=1", uri=True)
-        con.execute("PRAGMA journal_mode=MEMORY")
-        con.executescript(SCHEMA)
+    # Mounted/FUSE filesystems (Cowork device bridge) lack file locking and
+    # reject journal files; this is a single-writer app, so nolock + in-memory
+    # journal is safe everywhere and avoids ever leaving a hot journal behind.
+    con = sqlite3.connect(f"file:{path}?nolock=1", uri=True)
+    con.execute("PRAGMA journal_mode=MEMORY")
+    con.executescript(SCHEMA)
     con.row_factory = sqlite3.Row
     return con
 
