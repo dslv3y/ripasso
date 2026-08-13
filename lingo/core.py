@@ -76,6 +76,7 @@ def connect(db_path=None):
         # Mounted/FUSE filesystems (e.g. Cowork device bridge) often lack file
         # locking. Single-writer app -> nolock is safe.
         con = sqlite3.connect(f"file:{path}?nolock=1", uri=True)
+        con.execute("PRAGMA journal_mode=MEMORY")
         con.executescript(SCHEMA)
     con.row_factory = sqlite3.Row
     return con
