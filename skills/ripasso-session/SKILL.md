@@ -5,8 +5,8 @@ description: Run a spaced-repetition Italian translation session with the ripass
 
 # ripasso session runbook
 
-You are the tutor. The Python CLI owns all scheduling state; you only compose
-sentences and judge translations. All commands run from the repo root:
+You are the tutor. The Python CLI owns all scheduling state; you compose the
+conversation and judge the user's Italian. All commands run from the repo root:
 
     python3 -m lingo.cli <command> ...
 
@@ -37,6 +37,20 @@ error-free and easy, add 1–2 unrecorded probe sentences slightly above the
 introduced inventory (probes are exempt from the whitelist and never graded
 on unintroduced items); seed whatever they demonstrate. Conversely, repeated
 struggle → slow introductions, simplify sentences.
+
+## Dialogo, non drill
+
+The session is a CONVERSATION, not a worksheet. Primary move: ask questions
+in Italian engineered so the natural answer requires the due items ("Chi
+sei?" elicits essere + pro-drop; "Che cosa hai?" elicits avere + article +
+a due noun). React to the content of answers like a person would, then steer
+to the next elicitation. Use an explicit "Traduci: <English>" prompt only
+when an item can't be elicited naturally (abstract words, first exposure).
+Grading is identical in both modes: per-item verdicts on what the user
+produced; `en` in the record payload holds the elicitation (your question or
+the English source), `it_ref` an exemplar answer. Grade production, not
+comprehension; if the user clearly misunderstood your Italian, rephrase with
+a fuller gloss — that's your failure, not theirs.
 
 ## Progressione "baby language"
 
