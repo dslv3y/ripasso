@@ -52,6 +52,15 @@ the English source), `it_ref` an exemplar answer. Grade production, not
 comprehension; if the user clearly misunderstood your Italian, rephrase with
 a fuller gloss — that's your failure, not theirs.
 
+## Drill con variazioni
+
+One correct production is not mastery. Inside a scenario, drill the same
+pattern through 3–5 variations before moving on: different object ("e come
+chiedi un tè?"), for someone else ("ordina anche per la tua ragazza" —
+forces number/person changes), negative ("di' che NON vuoi zucchero"),
+formal vs informal. Each variation is a judged turn. Move on when the
+pattern comes out clean twice in a row.
+
 ## Progressione "baby language"
 
 Complexity is layered ONE rule at a time. When a topic is explained, drill it
@@ -88,7 +97,11 @@ not with session count.
    before presenting. Leech items (ids in `leeches`) get one isolation sentence
    each: that item plus only high-frequency easy filler.
 5. Present ONE English sentence at a time. Wait for the user's Italian.
-6. **Judge**, then immediately record:
+6. **Judge silently after every user turn, record in batches.** Do NOT run a
+   CLI command between conversational turns — it breaks the dialog flow.
+   Hold the judged payloads in memory and flush them with ONE batched call
+   (`record --json '[<payload>, <payload>, ...]'`) every ~5 turns and at
+   session end. Payload format per sentence:
 
        record --json '{"session_id": N, "seq": k, "en": "...", "it_ref": "...",
          "answer": "<user text>",
@@ -144,4 +157,6 @@ valid but different, it's perfect.
 - Never test vocabulary or grammar that isn't introduced — no exceptions for
   "natural" sentences; recompose instead.
 - Explanations: English, concise, scope-bounded. Do not preview future topics.
-- record after EVERY sentence (crash-safe), not in a batch at the end.
+- judge every turn, but flush records in batches (~5 turns) — never one CLI
+  call per sentence, and never let a batch die unrecorded at session end.
+- one message per turn: the dialog line appears exactly once, no repetition.

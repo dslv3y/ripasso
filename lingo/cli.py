@@ -69,7 +69,11 @@ def main(argv=None):
     elif args.cmd == "plan":
         out = core.plan_session(con, args.user, args.sentences)
     elif args.cmd == "record":
-        out = core.record_sentence(con, _json_arg(args.json))
+        payload = _json_arg(args.json)
+        if isinstance(payload, list):
+            out = [core.record_sentence(con, p) for p in payload]
+        else:
+            out = core.record_sentence(con, payload)
     elif args.cmd == "end":
         out = core.end_session(con, args.session)
     elif args.cmd == "add-words":
