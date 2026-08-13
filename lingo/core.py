@@ -311,10 +311,13 @@ def record_sentence(con, payload):
 
     results = []
     for v in payload.get("verdicts", []):
-        if v["item_id"] not in planned_ids:
+        row = con.execute("SELECT * FROM items WHERE id=?", (v["item_id"],)).fetchone()
+        # valid if planned, or introduced mid-session (on-demand words/topics)
+        mid_session = (row and row["user_id"] == sess["user_id"]
+                       and row["introduced_at"] >= sess["started_at"])
+        if v["item_id"] not in planned_ids and not mid_session:
             results.append({"item_id": v["item_id"], "error": "not in session plan"})
             continue
-        row = con.execute("SELECT * FROM items WHERE id=?", (v["item_id"],)).fetchone()
         verdict = v["verdict"]
         if verdict not in VERDICT_TO_RATING:
             results.append({"item_id": v["item_id"], "error": f"bad verdict '{verdict}'"})
