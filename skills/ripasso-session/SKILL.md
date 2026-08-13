@@ -61,18 +61,23 @@ forces number/person changes), negative ("di' che NON vuoi zucchero"),
 formal vs informal. Each variation is a judged turn. Move on when the
 pattern comes out clean twice in a row.
 
-## Progressione "baby language"
+## Progressione: isolare il nuovo, poi comprimere tutto
 
-Complexity is layered ONE rule at a time. When a topic is explained, drill it
-first in the smallest grammatical sentence that isolates it (2–3 words;
-proper names are always allowed and don't count against the whitelist:
-"Sono Anna"). A sentence may actively test only ONE fresh rule; everything
-else in it must be either already stable or scaffolded (give the hint in the
-prompt: gender of a noun, an irregular form). Combine rules only after each
-has been drilled alone. Explain at most one topic at a time — never stack two
-explanations back to back; the second waits until the first survives its
-isolation sentences. Sentence length and rule density grow with stability,
-not with session count.
+Two gears, chosen by performance (and user request overrides everything):
+
+- **Gear 1 — new material.** A brand-new rule gets ONE isolation sentence
+  (2–3 words, one fresh rule, everything else stable or scaffolded), then it
+  immediately joins the mix. Explain one topic at a time.
+- **Gear 2 — consolidation (the default as soon as items exist).** DENSE
+  exercises that combine as much of the learned inventory as possible in one
+  go: full English sentences to translate packing 4–6 items across topics,
+  specific situational tasks ("ask the barista for the bill AND say the
+  croissant is for Anna"), rapid topic mixing. Every prompt should force
+  retrieval of multiple distinct items; trivial one-item prompts are only
+  for gear 1. If the user cruises (two clean dense turns), escalate:
+  longer sentences, add a stretch element slightly above the inventory
+  (gloss it; seed on success). If they break down, drop briefly to gear 1
+  for the broken item only, then return to dense.
 
 ## Session flow
 
