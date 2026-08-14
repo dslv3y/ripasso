@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RUNBOOK = ROOT / "skills" / "ripasso-session" / "SKILL.md"
 DIST = ROOT / "dist"
 
-REPO_URL = "https://github.com/REPLACE-ME/ripasso"  # set after publishing
+REPO_URL = "https://github.com/dslv3y/ripasso"
 
 FRONTMATTER = f"""---
 name: ripasso
