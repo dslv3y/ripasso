@@ -23,9 +23,17 @@ description: Learn a language (Italian first) through spaced-repetition conversa
 
 LLM-agnostic bootstrap. All you need is a shell with python3 (3.10+) and git.
 
-1. **Locate an existing install**: look for `lingo/cli.py` under, in order:
-   `$RIPASSO_DIR`, `~/Projects/ripasso`, `./ripasso`. Found -> step 4.
-2. **Install**: `git clone {REPO_URL} ~/Projects/ripasso`
+0. **Pick where state should live BEFORE installing.** `data/ripasso.db` is
+   the user's entire learning history; it must persist across sessions.
+   If your own filesystem is ephemeral (cloud sandbox that resets) but you
+   can reach the user's machine (device bridge, shell connector, osascript,
+   SSH...), install and run there. Never leave the DB somewhere that resets.
+1. **Locate an existing install** -- check EVERY environment you can reach,
+   not just your own: `$RIPASSO_DIR`, `~/Projects/ripasso`, `./ripasso`,
+   both locally and on the user's machine. Found -> step 4. When the user
+   has used ripasso before, an install almost certainly exists -- ask them
+   where before cloning a duplicate.
+2. **Install**: `git clone {REPO_URL} <persistent-location>/ripasso`
    (if the URL is unreachable, ask the user for their fork URL or a zip of
    the repo and unpack it there instead).
 3. No dependencies: the FSRS scheduler is vendored; pure Python stdlib.
